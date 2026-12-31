@@ -1,0 +1,12 @@
+{
+  "name": "Wand Bridge",
+  "author": "Wand Bridge contributors",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "utility"
+    ],
+    "description": "Unofficial Wand setup and single-player trainer controls for SteamOS."
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+*.log
+*.dll
+*.exe
+*.iso
+*.wim
+*.esd
+.env*
+*.vdf
+pfx/
+downloads/
