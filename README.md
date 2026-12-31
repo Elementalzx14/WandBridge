@@ -2,7 +2,7 @@
 
 ## NEEDS TESTING
 
-**Steam Deck · Decky Loader · Beta 8.2**
+**Steam Deck · Decky Loader · Beta 8.2 · Wand (Wemod)**
 
 Use Decky's Quick Access menu to manage single-player games and reach Wand controls while playing on SteamOS. This unofficial pre-release is for testers. It is independent of Wand, Valve and Decky.
 
