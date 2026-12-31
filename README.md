@@ -1,5 +1,7 @@
 # Wand Bridge
 
+## NEEDS TESTING
+
 **Steam Deck · Decky Loader · Beta 8.2**
 
 Use Decky's Quick Access menu to manage single-player games and reach Wand controls while playing on SteamOS. This unofficial pre-release is for testers. It is independent of Wand, Valve and Decky.
